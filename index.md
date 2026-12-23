@@ -1,10 +1,10 @@
 # Nepal PG — Privacy Policy
 
-**Effective date:** [DATE]
+**Effective date:** December 23, 2026
 
-Nepal PG ("the app", "we", "us") is a study app for doctors preparing for postgraduate medical entrance exams in Nepal. It is operated by **[YOUR NAME OR BUSINESS NAME]**. This policy explains what information the app collects, why, and what you can do about it.
+Nepal PG ("the app", "we", "us") is a study app for doctors preparing for postgraduate medical entrance exams in Nepal. It is operated by **Nepal PG**. This policy explains what information the app collects, why, and what you can do about it.
 
-**Contact:** [SUPPORT EMAIL]
+**Contact:** vpitconsultancy@gmail.com
 
 ## Who this app is for
 
@@ -57,7 +57,7 @@ Data sent between the app and our servers is encrypted in transit using HTTPS. N
 
 ## How long we keep it
 
-We keep your information for as long as your account is active. When you ask us to delete your account, we delete your personal information within **[NUMBER] days**, except where we must keep something to comply with the law.
+We keep your information for as long as your account is active. When you ask us to delete your account, we delete your personal information within **30 days**.
 
 ## Your choices and rights
 
@@ -68,7 +68,7 @@ You can:
 - turn off notifications in your device settings;
 - ask us to delete your account and data. See [how to delete your account](delete-account).
 
-To ask about or correct your data, email [SUPPORT EMAIL].
+To ask about or correct your data, email vpitconsultancy@gmail.com.
 
 ## Changes to this policy
 
@@ -76,4 +76,4 @@ If we change this policy, we will update the effective date above and, for signi
 
 ## Contact us
 
-Questions about this policy: **[SUPPORT EMAIL]**
+Questions about this policy: **vpitconsultancy@gmail.com**
